@@ -1,8 +1,6 @@
-# Prepwise — AI Mock Interview Platform
+# Pravi — AI Mock Interview Platform
 
 <div align="center">
-
-![Prepwise Banner](https://github.com/user-attachments/assets/1c0131c7-9f2d-4e3b-b47c-9679e76d8f9a)
 
 **Next-generation interview preparation — practice with an AI voice agent, get instant structured feedback.**
 
@@ -11,8 +9,6 @@
 [![Tailwind CSS](https://img.shields.io/badge/-Tailwind_CSS-black?style=for-the-badge&logoColor=white&logo=tailwindcss&color=06B6D4)](https://tailwindcss.com)
 [![Firebase](https://img.shields.io/badge/-Firebase-black?style=for-the-badge&logoColor=white&logo=firebase&color=DD2C00)](https://firebase.google.com)
 [![TypeScript](https://img.shields.io/badge/-TypeScript-black?style=for-the-badge&logoColor=white&logo=typescript&color=3178C6)](https://typescriptlang.org)
-
-*A [JavaScript Mastery](https://www.youtube.com/@javascriptmastery/videos) project*
 
 </div>
 
@@ -35,7 +31,7 @@
 
 ## 1. Project Overview
 
-### What is Prepwise?
+### What is Pravi?
 
 Prepwise is a full-stack AI-powered interview preparation platform that allows job seekers to practice realistic interview sessions with a voice-enabled AI interviewer. It bridges the gap between passive learning (watching tutorials, reading guides) and real-world pressure by simulating live interview conditions — complete with voice interaction, dynamic questioning, and data-driven feedback.
 
@@ -45,7 +41,7 @@ Prepwise is a full-stack AI-powered interview preparation platform that allows j
 - **No immediate feedback** — After real interviews, candidates are left guessing what went wrong.
 - **Limited access to mentors** — Professional mock interviews are expensive and time-consuming to arrange.
 
-Prepwise solves this by providing an on-demand AI interviewer that adapts to your role, experience level, and tech stack — available 24/7, at zero cost.
+Pravi solves this by providing an on-demand AI interviewer that adapts to your role, experience level, and tech stack — available 24/7, at zero cost.
 
 ### Key Features
 
@@ -289,7 +285,7 @@ User Action
 
 ```bash
 # Clone the repository
-git clone https://github.com/adrianhajdin/ai_mock_interviews.git
+git clone https://github.com/NipunKushwaha-web/Pravi-Interview-Ai.git
 cd ai_mock_interviews
 
 # Install dependencies
@@ -536,6 +532,6 @@ This project is licensed under the **MIT License**. See the [LICENSE](LICENSE) f
 
 <div align="center">
 
-**Built with Next.js, Firebase, and Vapi AI** — a [JavaScript Mastery](https://www.youtube.com/@javascriptmastery/videos) production.
+**Built with Next.js, Firebase, and Vapi AI** — a [Nipun] production.
 
 </div>
