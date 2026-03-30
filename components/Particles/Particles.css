@@ -1,0 +1,9 @@
+.particles-container {
+  width: 100%;
+  height: 100%;
+  position: absolute; /* Or relative, depending on your layout */
+  top: 0;
+  left: 0;
+  overflow: hidden;
+  pointer-events: auto; /* Required if you want the hover effects to work */
+}
